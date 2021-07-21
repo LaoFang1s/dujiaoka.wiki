@@ -1,1 +1,1 @@
-https://github.com/assimon/dujiaoka.wiki.git
+https://github.com/assimon/dujiaoka.wiki
