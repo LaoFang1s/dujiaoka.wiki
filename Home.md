@@ -1,1 +1,1 @@
-https://github.com/assimon/dujiaoka.wiki
+https://github.com/assimon/dujiaoka/wiki/problems
